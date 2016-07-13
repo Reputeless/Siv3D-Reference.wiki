@@ -17,3 +17,7 @@ void Main()
 
 }
 ```
+
+![](https://github.com/Reputeless/Siv3D-Reference/raw/master/Tutorials/resource/Getting-started-with-siv3d/mouse.gif)
+
+
